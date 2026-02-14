@@ -1,0 +1,3 @@
+Model,Steps,Control_Effort,Avg_Lane_Error,Oscillations,Time,Success
+Normal_RL,533,389,36.26,137,8.83,True
+USL,167,23,6.29,0,2.71,True
